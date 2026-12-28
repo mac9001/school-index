@@ -1,0 +1,8 @@
+id,name,sort_order,description
+north-america,North America,1,"Private Ivy League foundations, endowed research powerhouses, public flagship systems, and global STEM institutes spanning the United States and Canada."
+europe,Europe,2,"Ancient collegiate federations, low-tuition continental public research flagships, Grandes Écoles, polytechnics, and medical institutes across seventeen nations."
+east-asia,East Asia,3,"National flagship campuses, imperial foundations, and rapidly rising engineering powerhouses across Japan, China, Hong Kong, South Korea, and Taiwan."
+south-southeast-asia,South & Southeast Asia,4,"Global maritime hubs in Singapore, autonomous Indian Institutes of Technology, and historic national research seats in India and Malaysia."
+oceania,Oceania,5,"Sandstone civic universities, national research anchors, and Pacific-rim innovation campuses across Australia and New Zealand."
+latin-america,Latin America,6,"Massive tuition-free national flagships, colonial-origin research centers, and selective private universities linking Brazil, Mexico, Chile, Argentina, and Colombia."
+middle-east-africa,Middle East & Africa,7,"Two of humanity’s oldest degree-granting centers alongside elite Israeli science institutes, Red Sea graduate campuses, and Southern African research leaders."

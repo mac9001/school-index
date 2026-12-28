@@ -1,0 +1,6 @@
+id,name,sort_order,description
+public-research,Public Research,1,"State-funded comprehensive universities balancing large-scale doctoral research, professional schools, and broad undergraduate accessibility."
+private-research,Private Research,2,"Independent non-profit research universities sustained by multi-billion-dollar endowments, philanthropic gifts, and selective residential admissions."
+institute-technology,Institute of Technology,3,"Engineering, physical sciences, computing, and architecture specialists driving patent output, deep-tech startups, and applied national laboratories."
+collegiate-federation,Collegiate Federation,4,"Historic or modern federations of autonomous residential colleges sharing central degree-granting faculties, libraries, and examination systems."
+specialized-medical,Specialized & Medical,5,"Focused graduate or disciplinary leaders dedicated primarily to biomedicine, fundamental natural sciences, or economics and the social sciences."

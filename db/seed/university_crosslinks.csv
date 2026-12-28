@@ -1,0 +1,43 @@
+university_id,target_site,target_slug,target_name,relation_note
+harvard-university,leader,john-f-kennedy,John F. Kennedy,Harvard College alumnus (Class of 1940) who wrote his senior thesis on British appeasement at Harvard.
+harvard-university,leader,barack-obama,Barack Obama,Harvard Law School graduate (1991) and first African American president of the Harvard Law Review.
+harvard-university,leader,franklin-d-roosevelt,Franklin D. Roosevelt,Graduated from Harvard College in 1904 before leading the United States through the Depression and World War II.
+harvard-university,leader,theodore-roosevelt,Theodore Roosevelt,Harvard College alumnus (1880) and prolific naturalist and reformer.
+university-of-oxford,leader,margaret-thatcher,Margaret Thatcher,"Studied chemistry at Somerville College, Oxford, before becoming Britain’s first female prime minister."
+university-of-oxford,leader,indira-gandhi,Indira Gandhi,"Attended Somerville College, Oxford, studying modern history prior to leading India."
+university-of-cambridge,leader,isaac-newton,Isaac Newton,"Fellow of Trinity College, Cambridge, where he authored Principia Mathematica."
+university-of-cambridge,leader,charles-darwin,Charles Darwin,"Graduated from Christ’s College, Cambridge, in 1831 prior to the HMS Beagle voyage."
+university-of-cambridge,leader,jawaharlal-nehru,Jawaharlal Nehru,"Read natural sciences at Trinity College, Cambridge, before becoming India’s first prime minister."
+princeton-university,leader,woodrow-wilson,Woodrow Wilson,"Served as Princeton’s 13th president (1902–1910), introducing the preceptorial system before the White House."
+princeton-university,leader,albert-einstein,Albert Einstein,"Although affiliated with Princeton’s Institute for Advanced Study, Einstein became synonymous with Princeton’s scholarly skyline."
+columbia-university,leader,barack-obama,Barack Obama,Graduated from Columbia College in 1983 with a degree in political science.
+columbia-university,leader,theodore-roosevelt,Theodore Roosevelt,Attended Columbia Law School following his undergraduate studies at Harvard.
+yale-university,leader,george-h-w-bush,George H. W. Bush,Captained Yale’s baseball team and graduated in 1948 with honors in economics.
+university-of-pennsylvania,landmark,independence-hall,Independence Hall,Located nearby in Philadelphia’s historic district where founder Benjamin Franklin helped shape civic institutions.
+massachusetts-institute-of-technology,leader,kofi-annan,Kofi Annan,Completed a Master of Science in management at MIT Sloan School of Management in 1972.
+stanford-university,leader,herbert-hoover,Herbert Hoover,Member of Stanford’s pioneer Class of 1895 and namesake of the Hoover Institution.
+eth-zurich,leader,albert-einstein,Albert Einstein,Graduated from ETH Zurich in 1900 and later returned as professor of theoretical physics.
+sorbonne-university,landmark,eiffel-tower,Eiffel Tower,Anchors the same historic Paris Left Bank intellectual axis framing the Latin Quarter.
+sorbonne-university,leader,charles-de-gaulle,Charles de Gaulle,Studied and intersected deeply with Paris’s central civic and republican scholarly institutions.
+sapienza-university-of-rome,landmark,colosseum,Colosseum,Located across central Rome from the historic seat of the Republic and Roman civic architecture.
+university-of-bologna,landmark,two-towers-bologna,Two Towers of Bologna,Medieval landmark towers rising steps from Europe’s oldest continuously operating university quarter.
+university-of-edinburgh,landmark,edinburgh-castle,Edinburgh Castle,Crowns the basalt skyline overlooking the Old Town academic quadrangle below.
+cairo-university,landmark,great-pyramid-of-giza,Great Pyramid of Giza,Rises along the western Giza plateau minutes from Cairo University’s main domed campus.
+al-azhar-university,landmark,cairo-citadel,Citadel of Saladin,Historic Cairo fortress standing beside the medieval Islamic scholarly quarter of Al-Azhar.
+al-qarawiyyin,landmark,fez-medina,Medina of Fez,Encompasses the ninth-century mosque-university complex in the heart of Fez el-Bali.
+university-of-tokyo,leader,shigeru-yoshida,Shigeru Yoshida,Tokyo Imperial University alumnus who guided Japan’s post-war recovery as prime minister.
+national-university-of-singapore,leader,lee-kuan-yew,Lee Kuan Yew,"Studied at Raffles College, a direct predecessor institution of modern NUS."
+university-of-cape-town,landmark,table-mountain,Table Mountain,Devil’s Peak and Table Mountain form the immediate granite backdrop above UCT’s Upper Campus.
+university-of-cape-town,leader,nelson-mandela,Nelson Mandela,Received an honorary doctorate and closely backed post-apartheid transformation at South Africa’s oldest university.
+university-of-the-witwatersrand,leader,nelson-mandela,Nelson Mandela,Studied law at Wits University in Johannesburg before launching his anti-apartheid legal practice.
+heidelberg-university,landmark,heidelberg-castle,Heidelberg Castle,Red-sandstone Renaissance castle rising directly above Heidelberg’s historic Old Town university halls.
+trinity-college-dublin,landmark,book-of-kells-long-room,Trinity College Long Room,Celebrated barrel-vaulted library preserving the ninth-century illuminated Book of Kells.
+university-of-sydney,landmark,sydney-opera-house,Sydney Opera House,Anchored along Sydney Harbour northeast of the sandstone Camperdown quadrangle.
+university-of-sao-paulo,leader,fernando-henrique-cardoso,Fernando Henrique Cardoso,Sociologist trained and tenured at USP before serving two terms as President of Brazil.
+unam,landmark,palacio-de-bellas-artes,Palacio de Bellas Artes,Mexico City landmark standing northeast of UNAM’s UNESCO-listed modernist Central University City campus.
+peking-university,landmark,summer-palace,Summer Palace,Former imperial gardens stand immediately northwest of Peking University’s lakeside Weiming campus.
+tsinghua-university,landmark,summer-palace,Summer Palace,Former Qing royal gardens border Tsinghua’s historic western campus grounds in Haidian.
+university-of-coimbra,landmark,biblioteca-joanina,Biblioteca Joanina,Baroque gilded library inside Coimbra’s UNESCO-inscribed hilltop university complex.
+jagiellonian-university,leader,nicolaus-copernicus,Nicolaus Copernicus,Studied astronomy and mathematics in Krakow at the Collegium Maius from 1491 to 1495.
+university-of-padua,leader,galileo-galilei,Galileo Galilei,"Held the chair of mathematics at Padua from 1592 to 1610, refining his telescope observations there."
+hebrew-university-of-jerusalem,leader,albert-einstein,Albert Einstein,Co-founder of the university and benefactor who bequeathed his personal manuscripts and papers to Jerusalem.
