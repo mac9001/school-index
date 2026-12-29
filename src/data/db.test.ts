@@ -78,13 +78,13 @@ const REQUIRED_FLAGSHIPS = [
 ];
 
 describe('School Index normalized dataset', () => {
-  it('contains exactly 100 unique universities ranked 1..100', () => {
-    expect(dataset.universities).toHaveLength(100);
-    expect(dataset.counts.universities).toBe(100);
+  it('contains exactly 105 unique universities ranked 1..105', () => {
+    expect(dataset.universities).toHaveLength(105);
+    expect(dataset.counts.universities).toBe(105);
     const ids = new Set(dataset.universities.map((u) => u.id));
-    expect(ids.size).toBe(100);
+    expect(ids.size).toBe(105);
     const ranks = dataset.universities.map((u) => u.rank).sort((a, b) => a - b);
-    expect(ranks).toEqual(Array.from({ length: 100 }, (_, i) => i + 1));
+    expect(ranks).toEqual(Array.from({ length: 105 }, (_, i) => i + 1));
   });
 
   it('includes all required flagship global universities', () => {
@@ -139,14 +139,18 @@ describe('School Index normalized dataset', () => {
     }
   });
 
-  it('produces 8 Top 10 lists with 10 unique entries each', () => {
-    expect(LIST_DEFS).toHaveLength(8);
+  it('produces 10 Top 10 lists with 10 unique entries each (incl. US Public & Private)', () => {
+    expect(LIST_DEFS).toHaveLength(10);
     for (const def of LIST_DEFS) {
       const items = def.filterSort(dataset.universities);
       expect(items, `List ${def.id} length`).toHaveLength(10);
       const unique = new Set(items.map((x) => x.id));
       expect(unique.size, `List ${def.id} uniqueness`).toBe(10);
     }
+    const usPub = LIST_DEFS.find((l) => l.id === 'us-public-universities')!.filterSort(dataset.universities);
+    expect(usPub.every((u) => u.country_id === 'us' && u.is_public)).toBe(true);
+    const usPriv = LIST_DEFS.find((l) => l.id === 'us-private-universities')!.filterSort(dataset.universities);
+    expect(usPriv.every((u) => u.country_id === 'us' && !u.is_public)).toBe(true);
   });
 
   it('preserves full UC Wikipedia slugs with commas', () => {

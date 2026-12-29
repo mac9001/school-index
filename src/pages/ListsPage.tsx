@@ -20,12 +20,12 @@ export function ListsPage() {
     return (
       <div className="container page-flow">
         <header className="group-header">
-          <p className="eyebrow">Curated Rankings &middot; 8 Collections</p>
+          <p className="eyebrow">Curated Rankings &middot; 10 Collections</p>
           <h1>Top 10 Global University Lists</h1>
           <p className="hero-lead">
-            Explore eight thematic Top 10 rankings computed straight from the normalized School Index SQLite dataset—from
-            scientific research leaders and Nobel lineages to ultra-selective STEM institutes and zero- or low-tuition
-            flagships.
+            Explore ten thematic Top 10 rankings computed straight from the normalized School Index SQLite dataset—from
+            scientific research leaders, US Public and US Private flagships, and Nobel lineages to ultra-selective STEM
+            institutes and low-tuition universities.
           </p>
         </header>
 
@@ -48,13 +48,14 @@ export function ListsPage() {
         </section>
 
         <article className="editorial-card">
-          <h2>Why Measure Global Universities Across Eight Lenses?</h2>
+          <h2>Why Measure Global Universities Across Ten Lenses?</h2>
           <p>
             Higher-education excellence takes sharply different shapes depending on what a scholar values most.
             Research Output isolates citation scale and laboratory firepower; Nobel Laureates captures deep historical
             scientific impact; Oldest Surviving Universities traces nearly twelve centuries of continuous scholarship;
-            while Best Value Low-Tuition Flagships spotlights institutions delivering top-tier prestige without
-            six-figure tuition bills.
+            our dedicated US Public and US Private Top 10 lists compare America’s state flagships against heavily
+            endowed private peers; and Best Value Low-Tuition Flagships spotlights institutions delivering top-tier
+            prestige without six-figure tuition bills.
           </p>
           <p>
             Browse any collection above to review ranked cards, a sortable comparison table, statistical context, and

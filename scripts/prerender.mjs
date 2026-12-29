@@ -111,6 +111,8 @@ const LIST_ROUTES = [
   ['largest-endowments', 'Largest Endowments — Top 10 University Funds'],
   ['top-stem-institutes', 'Top STEM & Technology Institutes — Top 10 Worldwide'],
   ['leading-asia-oceania', 'Leading Asian & Oceanic Universities — Top 10'],
+  ['us-public-universities', 'Top 10 US Public Universities — Flagship Rankings'],
+  ['us-private-universities', 'Top 10 US Private Universities — Elite Research Rankings'],
 ];
 
 const routes = [
@@ -132,7 +134,7 @@ const routes = [
   {
     path: '/lists/',
     title: 'Top 10 Global University Lists — School Index',
-    description: 'Eight curated Top 10 rankings covering highest research output, most Nobel laureates, oldest foundations, selectivity, best value flagships, endowments, and STEM institutes.',
+    description: 'Ten curated Top 10 rankings covering highest research output, US Public and US Private universities, most Nobel laureates, oldest foundations, selectivity, best value flagships, endowments, and STEM institutes.',
   },
   {
     path: '/about/',
