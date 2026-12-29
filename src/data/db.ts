@@ -265,6 +265,36 @@ export const LIST_DEFS: ListDef[] = [
         .sort((a, b) => getPrestigeScore(b) - getPrestigeScore(a) || b.overall_score - a.overall_score)
         .slice(0, 10),
   },
+  {
+    id: 'us-public-universities',
+    title: 'Top 10 US Public Universities',
+    shortTitle: 'Top 10 US Public',
+    eyebrow: 'Top 10 US Public Flagships',
+    description:
+      'The ten highest-scoring public research universities in the United States ranked by overall index score (research, teaching, legacy, and affordability)—spanning the UC system, Michigan, UIUC, UNC, Wisconsin, Texas, Washington, Georgia Tech, Virginia, and Florida.',
+    metricLabel: 'Overall / Research',
+    getMetric: (u) => `${u.overall_score}/100 · R${u.research_score}`,
+    filterSort: (unis) =>
+      unis
+        .filter((u) => u.country_id === 'us' && u.is_public)
+        .sort((a, b) => b.overall_score - a.overall_score || b.research_score - a.research_score || a.rank - b.rank)
+        .slice(0, 10),
+  },
+  {
+    id: 'us-private-universities',
+    title: 'Top 10 US Private Universities',
+    shortTitle: 'Top 10 US Private',
+    eyebrow: 'Top 10 US Private Institutions',
+    description:
+      'The ten highest-scoring private research universities and institutes in the United States ranked by overall index score—spanning Harvard, MIT, Princeton, Stanford, Caltech, Yale, Chicago, Columbia, Johns Hopkins, and Penn.',
+    metricLabel: 'Overall / Research',
+    getMetric: (u) => `${u.overall_score}/100 · R${u.research_score}`,
+    filterSort: (unis) =>
+      unis
+        .filter((u) => u.country_id === 'us' && !u.is_public)
+        .sort((a, b) => b.overall_score - a.overall_score || b.research_score - a.research_score || a.rank - b.rank)
+        .slice(0, 10),
+  },
 ];
 
 export const listsMap = new Map<string, ListDef>(LIST_DEFS.map((l) => [l.id, l]));

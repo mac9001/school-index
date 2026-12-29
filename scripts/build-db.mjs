@@ -218,9 +218,9 @@ if (unused.length > 0) {
   throw new Error(`Unused countries in countries.csv: ${unused.join(', ')}`);
 }
 
-// Verify exact 100 entries
-if (universities.length !== 100) {
-  throw new Error(`Expected exactly 100 universities, got ${universities.length}`);
+// Verify exact 105 entries
+if (universities.length !== 105) {
+  throw new Error(`Expected exactly 105 universities, got ${universities.length}`);
 }
 
 const dataset = {
